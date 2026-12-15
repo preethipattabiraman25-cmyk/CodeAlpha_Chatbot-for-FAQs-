@@ -1,0 +1,153 @@
+
+[
+  {
+    "id": 1,
+    "question": "How can I apply for college admission?",
+    "answer": "You can apply for college admission through the official college admission portal or by contacting the admission office."
+  },
+  {
+    "id": 2,
+    "question": "What courses are available in the college?",
+    "answer": "The college offers various undergraduate and postgraduate courses. Contact the admission office for the latest course list."
+  },
+  {
+    "id": 3,
+    "question": "What is the admission eligibility?",
+    "answer": "Admission eligibility depends on the selected course and university regulations. Check the official admission guidelines."
+  },
+  {
+    "id": 4,
+    "question": "How can I contact the admission office?",
+    "answer": "You can contact the college admission office through the official college website or visit the campus."
+  },
+  {
+    "id": 5,
+    "question": "What is the college fee structure?",
+    "answer": "The fee structure depends on the course and admission category. Contact the accounts office for accurate fee details."
+  },
+  {
+    "id": 6,
+    "question": "Are scholarships available for students?",
+    "answer": "Eligible students may apply for government and institutional scholarships. Contact the scholarship section for details."
+  },
+  {
+    "id": 7,
+    "question": "How can I pay my college fees?",
+    "answer": "Students can check the available fee payment methods through the college accounts office or official portal."
+  },
+  {
+    "id": 8,
+    "question": "Can I pay fees in installments?",
+    "answer": "Installment payment options depend on college policies. Please contact the accounts office."
+  },
+  {
+    "id": 9,
+    "question": "How can I check my examination timetable?",
+    "answer": "Students can check the examination timetable through the college notice board or official student portal."
+  },
+  {
+    "id": 10,
+    "question": "When will semester examinations be conducted?",
+    "answer": "Semester examination dates are announced by the university or examination department."
+  },
+  {
+    "id": 11,
+    "question": "How can I get my examination results?",
+    "answer": "Students can check their examination results through the official university result portal."
+  },
+  {
+    "id": 12,
+    "question": "What should I do if I fail an examination?",
+    "answer": "Contact your department or examination office to understand the revaluation and supplementary examination procedures."
+  },
+  {
+    "id": 13,
+    "question": "What is the minimum attendance requirement?",
+    "answer": "Attendance requirements follow university regulations and college policies. Contact your department for the applicable rules."
+  },
+  {
+    "id": 14,
+    "question": "How can I apply for leave?",
+    "answer": "You can apply for leave by following your department's leave application procedure and submitting the required documents."
+  },
+  {
+    "id": 15,
+    "question": "Where can I find placement information?",
+    "answer": "Students can contact the placement and training cell for information about placement activities."
+  },
+  {
+    "id": 16,
+    "question": "Does the college provide internship opportunities?",
+    "answer": "Students can get internship guidance and opportunity information from the placement cell and their department."
+  },
+  {
+    "id": 17,
+    "question": "How can I prepare for campus placements?",
+    "answer": "Practice programming, aptitude, communication skills, technical interviews and resume preparation."
+  },
+  {
+    "id": 18,
+    "question": "Does the college have a library?",
+    "answer": "Students can contact the library section for information about available books, journals and digital resources."
+  },
+  {
+    "id": 19,
+    "question": "What are the library working hours?",
+    "answer": "Please check the library notice board or contact the librarian for current working hours."
+  },
+  {
+    "id": 20,
+    "question": "Is Wi-Fi available on campus?",
+    "answer": "Contact the college administration or IT support department for campus Wi-Fi access information."
+  },
+  {
+    "id": 21,
+    "question": "Does the college provide transportation?",
+    "answer": "Contact the transportation department for bus routes, availability and fee information."
+  },
+  {
+    "id": 22,
+    "question": "Is hostel accommodation available?",
+    "answer": "Contact the hostel administration for accommodation availability, facilities and fee details."
+  },
+  {
+    "id": 23,
+    "question": "Is there a canteen in the college?",
+    "answer": "Contact the college administration for information about campus canteen facilities."
+  },
+  {
+    "id": 24,
+    "question": "How can I get a bonafide certificate?",
+    "answer": "Submit a bonafide certificate request through your department or the college administrative office."
+  },
+  {
+    "id": 25,
+    "question": "How can I get a transfer certificate?",
+    "answer": "Contact the administrative office and follow the required application procedure for a transfer certificate."
+  },
+  {
+    "id": 26,
+    "question": "Who should I contact for academic doubts?",
+    "answer": "You can contact your subject faculty, class advisor or department head for academic assistance."
+  },
+  {
+    "id": 27,
+    "question": "Does the college conduct technical events?",
+    "answer": "Students can check department announcements and college event notifications for technical events and workshops."
+  },
+  {
+    "id": 28,
+    "question": "Are sports facilities available?",
+    "answer": "Contact the physical education department for details about sports facilities and activities."
+  },
+  {
+    "id": 29,
+    "question": "Where can I find college announcements?",
+    "answer": "Students can check the official college website, notice boards and authorized communication channels."
+  },
+  {
+    "id": 30,
+    "question": "How can I contact the college?",
+    "answer": "Visit the official college website to find verified contact numbers, email addresses and campus information."
+  }
+]
